@@ -1,4 +1,5 @@
 import './App.css';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
           </a>
         </p>
       </header>
+      <SpeedInsights />
     </div>
   );
 }
